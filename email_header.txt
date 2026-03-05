@@ -1,0 +1,7 @@
+From: PayPal Security <support@paypa1.com>
+To: user@example.com
+Subject: Urgent: Verify your account immediately
+Date: Tue, 14 Jan 2026 10:22:33 -0500
+Received: from mail.paypa1.com (185.234.219.87)
+Authentication-Results: spf=fail dkim=fail dmarc=fail
+Message-ID: <1029384756@mail.paypa1.com>
